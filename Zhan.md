@@ -1,4 +1,4 @@
-# Il vostro nome e cognome
+# Zhan Sandro
 
 **Rispondi alle domande**
 1. Spiega la differenza tra Working Directory, Staging Area e Repository locale
